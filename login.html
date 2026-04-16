@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — StoreOS</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+  <div class="auth-wrapper">
+    <div class="auth-card">
+
+      <div>
+        <div class="nav-brand" style="font-size:1.5rem; margin-bottom:0.5rem;">⬡ StoreOS</div>
+        <h2>Iniciar <span>Sesión</span></h2>
+        <p style="color:var(--text-muted); font-size:0.85rem; margin-top:0.4rem;">
+          ¿No tienes cuenta? <a href="registro.html" style="color:var(--accent); text-decoration:none; font-weight:600;">Regístrate</a>
+        </p>
+      </div>
+
+      <div class="form-card" style="gap:1rem;">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" placeholder="••••••••">
+        </div>
+        <button onclick="login()">Ingresar</button>
+        <p id="mensaje"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

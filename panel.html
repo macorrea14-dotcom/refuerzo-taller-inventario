@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel — StoreOS</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-brand">⬡ StoreOS</a>
+    <a href="inventario.html">Inventario</a>
+    <a href="caja.html">Caja</a>
+    <a href="ventas.html">Ventas</a>
+    <button onclick="cerrarSesion()" style="width:auto; padding:0.4rem 1rem; font-size:0.85rem; margin-left:auto;">Cerrar sesión</button>
+  </nav>
+
+  <div class="panel-wrapper">
+    <div class="panel-header">
+      <div>
+        <h2>Panel <span>Principal</span></h2>
+        <p id="bienvenida"></p>
+      </div>
+    </div>
+
+    <div class="panel-nav">
+      <a href="inventario.html">📦 Inventario</a>
+      <a href="caja.html">🛒 Caja</a>
+      <a href="ventas.html">📊 Historial de ventas</a>
+      <a href="registro.html">👤 Gestión de usuarios</a>
+    </div>
+  </div>
+
+  <script src="js/panel.js"></script>
+</body>
+</html>
